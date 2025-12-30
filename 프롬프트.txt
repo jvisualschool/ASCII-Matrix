@@ -1,0 +1,5 @@
+웹캠 아스키(ASCII) 매트릭스 필터
+
+PLAINTEXT Copy Code
+사용자의 웹캠 스트림을 받아 실시간으로 비디오 영상을 녹색 텍스트로 된 아스키 아트(ASCII Art)로 변환하여 렌더링하되, 어두운 부분은 빈 공간으로, 밝은 부분은 복잡한 문자로 표현하여 영화 매트릭스의 '디지털 비' 속에 내 얼굴이 갇힌 듯한 사이버펑크 효과를 고해상도로 끊김 없이 보여줘.
+Implementation Advice: Use a hidden `<video>` element with `navigator.mediaDevices.getUserMedia` feeding into a helper **Canvas** to read pixel data (`getImageData`). Map pixel brightness to an **ASCII** character set. Render the text string to the main Canvas. 모든 의존관계의 코드를 하나의 HTML에 담는 형태로 코드 작성.
